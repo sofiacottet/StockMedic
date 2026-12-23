@@ -14,6 +14,8 @@ El sistema permite:
 - Modificar la cantidad de un ingreso
 - Eliminar un ingreso, con confirmación previa
 
+<img width="1020" height="636" alt="image" src="https://github.com/user-attachments/assets/a23038b2-1a06-41fd-8912-eb1f372cc0ff" />
+
 ## ✅ Validaciones
 
 - Código de barras de 6 caracteres alfanuméricos
